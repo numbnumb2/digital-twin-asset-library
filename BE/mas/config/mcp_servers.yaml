@@ -1,0 +1,13 @@
+# MCP 服务器配置
+# 用户通过 shell `t mcp add` 添加的全局 MCP 服务器
+# 这些工具在所有任务执行中始终可用
+
+servers: []
+# 示例:
+# servers:
+#   - name: filesystem
+#     command: "npx -y @anthropic/mcp-server-filesystem /path/to/dir"
+#     tools: []  # 空列表 = 自动发现所有工具
+#   - name: github
+#     command: "npx -y @anthropic/mcp-server-github"
+#     tools: [search_repositories, get_file_contents]

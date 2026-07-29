@@ -1,0 +1,6 @@
+providers:
+  alibaba:
+    api_key: sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+models:
+- model_id: alibaba/qwen-plus
+default_model: alibaba/qwen-plus

@@ -1,0 +1,40 @@
+# 默认忽略根目录一切（白名单模式：仅放行下方的项目代码）
+*
+
+# 放行根部署文件与 .gitignore 本身
+!.gitignore
+!package.json
+!package-lock.json
+!requirements.txt
+!DEPLOY_README.md
+!deploy.bat
+!run.bat
+
+# 放行项目目录
+!BE/
+!FE/
+
+# 递归放行目录内全部内容（须位于再忽略规则之前）
+!BE/**
+!FE/**
+
+# 排除前端冗余依赖目录（与父级配置重复，无源码）
+FE/digital-twin-asset-library/依赖/
+
+# Python 缓存不应入库
+**/__pycache__/
+*.pyc
+
+# 密钥/环境文件（如存在则显式忽略，避免泄露）
+**/.env
+**/.env.*
+
+# 含真实 API Key 的配置文件不入库（已提供 models.example.yaml 模板）
+BE/mas/config/models.yaml
+
+# 运行时数据快照与二进制归档不入库（非源码产物）
+BE/bus_snapshots/
+*.zip
+
+# 前端运行时用户上传的模型文件（非源码）
+FE/digital-twin-asset-library/public/models/uploads/
